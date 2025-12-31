@@ -1,0 +1,17 @@
+div#root.light {
+    background-color: #fff;
+    color: #000;
+}
+
+div#root.dark {
+    background-color: #121212;
+    color: #fff;
+}
+
+.bg-dark {
+    background-color: #000;
+}
+
+.bg-light {
+    background-color: #fbfbfb;
+}

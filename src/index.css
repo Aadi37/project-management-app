@@ -1,13 +1,53 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+@font-face {
+  font-family: "Athletics";
+  src: url("./Fonts/AthleticsMedium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+@font-face {
+  font-family: "Athletics";
+  src: url("./Fonts/AthleticsBold.otf") format("opentype");
+  font-weight: 800;
+  font-style: normal;
+}
+body {
+    font-family: "Athletics";
+}
+
+/* popups */
+.Darkpopup {
+    background-color: #1e1e1e;
+    width: 40%;
+    /* padding: 15px; */
+    border-radius: 5px;
+}
+.Darkpopup .modelHeader {
+    border-bottom: 1px solid #ffffff26;
+    padding: 15px;
+}
+.modelBody {
+    padding: 15px;
+}
+.btn-primary {
+    background-color: #4e4bb8;
+    padding: 8px 32px;
+    border-radius: 5px;
+}
+.Darkpopup .InputText {
+    width: 100%;
+    padding: 5px;
+    border: 1px solid #ffffff0d;
+    border-radius: 5px;
+    height: 40px;
+}
+select.form-select {
+    width: 100%;
+    width: 100%;
+    padding: 5px;
+    border: 1px solid #ffffff0d;
+    border-radius: 5px;
+}
+select.form-select option {
+    background-color: #1e1e1e;
 }
